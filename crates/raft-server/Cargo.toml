@@ -1,0 +1,23 @@
+[package]
+name = "raft-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Distributed key-value store server with Raft consensus"
+
+[[bin]]
+name = "raft-kv-server"
+path = "src/main.rs"
+
+[dependencies]
+raft-core = { path = "../raft-core" }
+raft-storage = { path = "../raft-storage" }
+raft-transport = { path = "../raft-transport" }
+tokio = { workspace = true }
+tonic = { workspace = true }
+clap = { workspace = true }
+toml = { workspace = true }
+serde = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
