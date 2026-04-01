@@ -1,0 +1,19 @@
+[package]
+name = "raft-transport"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "gRPC transport layer for Raft inter-node and client communication"
+
+[dependencies]
+raft-core = { path = "../raft-core" }
+raft-storage = { path = "../raft-storage" }
+tonic = { workspace = true }
+prost = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+bincode = { workspace = true }
+
+[build-dependencies]
+tonic-build = { workspace = true }
