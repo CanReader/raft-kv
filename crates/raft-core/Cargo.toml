@@ -1,0 +1,12 @@
+[package]
+name = "raft-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure Raft consensus algorithm implementation with no I/O dependencies"
+
+[dependencies]
+serde = { workspace = true }
+thiserror = { workspace = true }
+rand = { workspace = true }
+tracing = { workspace = true }
