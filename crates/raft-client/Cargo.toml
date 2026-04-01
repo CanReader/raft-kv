@@ -1,0 +1,19 @@
+[package]
+name = "raft-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI client for the Raft distributed key-value store"
+
+[[bin]]
+name = "raft-kv-client"
+path = "src/main.rs"
+
+[dependencies]
+raft-transport = { path = "../raft-transport" }
+tonic = { workspace = true }
+tokio = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
