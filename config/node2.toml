@@ -1,0 +1,17 @@
+node_id = 2
+listen_addr = "127.0.0.1:50052"
+data_dir = "./data/node2"
+
+[[peers]]
+id = 1
+address = "http://127.0.0.1:50051"
+
+[[peers]]
+id = 3
+address = "http://127.0.0.1:50053"
+
+[raft]
+election_timeout_min_ms = 150
+election_timeout_max_ms = 300
+heartbeat_interval_ms = 50
+snapshot_threshold = 10000
